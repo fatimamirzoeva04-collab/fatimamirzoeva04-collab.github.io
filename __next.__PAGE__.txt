@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1e8blic1djf2d.js"
+3:I[79520,["$2"],""]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+9:"/_next/static/chunks/0d0mazexygyjo.js"
+a:"/_next/static/chunks/2yf8wzubdvrby.js"
+b:I[9616,["$2","$9","$a"],"default"]
+c:I[92349,["$2","$9","$a"],"default"]
+d:I[37681,["$2","$9","$a"],"default"]
+e:I[3825,["$2","$9","$a"],"default"]
+f:I[20071,["$2","$9","$a"],"default"]
+10:I[97367,["$2"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+:HL["/_next/static/chunks/22sihg2gt46de.css","style"]
+7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$Lb",null,{}],["$","main",null,{"id":"main","children":[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}]]}],["$","footer",null,{"id":"contact","className":"bg-midnight text-pale","children":["$","div",null,{"className":"mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28","children":[["$","p",null,{"className":"font-mono text-[11px] uppercase tracking-[0.22em] text-silver","children":"Contact"}],["$","h2",null,{"className":"mt-5 max-w-4xl font-display text-[clamp(2.4rem,5.4vw,5.2rem)] leading-[0.95] text-warm","children":["Building something with AI, or need someone to ",["$","em",null,{"className":"text-silver-sheen","children":"keep it on track?"}]]}],["$","div",null,{"className":"mt-10 flex flex-wrap gap-x-10 gap-y-4 text-lg","children":[["$","a",null,{"href":"mailto:fmm7823@nyu.edu","className":"underline decoration-silver/40 underline-offset-8 hover:decoration-pale","children":"fmm7823@nyu.edu"}],["$","a",null,{"href":"https://www.linkedin.com/in/fotima-mirzoeva-321778176","target":"_blank","rel":"noopener noreferrer","className":"underline decoration-silver/40 underline-offset-8 hover:decoration-pale","children":["LinkedIn",["$","span",null,{"className":"sr-only","children":" (opens in a new tab)"}]," ↗"]}]]}],["$","div",null,{"className":"mt-20 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 font-mono text-[10px] uppercase tracking-[0.2em] text-silver/70 md:flex-row","children":[["$","span",null,{"children":"© 2026 Fotima Mirzoeva"}],["$","span",null,{"children":"New York, NY"}]]}]]}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/0d0mazexygyjo.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2yf8wzubdvrby.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$7"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/22sihg2gt46de.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1e8blic1djf2d.js","async":true}]],["$","html",null,{"lang":"en","className":"  ","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","$L3",null,{"id":"pre-anim","strategy":"beforeInteractive","children":"(function(){try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var d=document.documentElement;d.classList.add('anim-pending');var seen=false;try{seen=sessionStorage.getItem('fm-intro-seen')==='1'}catch(e){}if(!seen)d.classList.add('show-curtain');setTimeout(function(){d.classList.remove('anim-pending','show-curtain')},3500)}}catch(e){}})();"}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F5F6F8"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fotima Mirzoeva | Project Management, Technology, Global Programs"}],["$","meta","1",{"name":"description","content":"Fotima Mirzoeva is an MS in Project Management (STEM) student at NYU who delivers programs across borders and is building toward AI, tech, and product roles."}],["$","meta","2",{"property":"og:title","content":"Fotima Mirzoeva"}],["$","meta","3",{"property":"og:description","content":"Project management, technology, and global programs."}],["$","meta","4",{"name":"twitter:card","content":"summary"}],["$","meta","5",{"name":"twitter:title","content":"Fotima Mirzoeva"}],["$","meta","6",{"name":"twitter:description","content":"Project management, technology, and global programs."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$7"}},"a":"$@19","u":"$@1a","b":"HxFTqF57rY6BboEApw9fZ"}
+12:null
+7:300
+1a:true
+7:C
+19:0
+6:"$undefined"
+18:"$undefined"
+13:"$undefined"
